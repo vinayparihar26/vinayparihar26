@@ -19,8 +19,6 @@ n extremely lightweight structure loading entirely with HTML, CSS, and minimal J
 ## Preview
 Live Demo: [https://vinayparihar26.github.io/vinay_portfolio/](https://vinayparihar26.github.io/vinayparihar26/)
 
-## Getting Started
-Since this is a static website with zero dependencies, there are no build steps, node modules, or local servers required. Just clone and double click `index.html`.
 
 ## Contact
 - GitHub: [@vinayparihar26](https://github.com/vinayparihar26)
